@@ -1,2 +1,6 @@
 # Data-cleaning-in-EXCEL-United-States-president-info-
 Cleaned U.S. Presidents Excel dataset for learning data wrangling in Excel. Covers name, party, vice president, salary, and dates—ideal for practicing removing duplicates, correcting types, and prepping for ATS and analytics roles.
+This project provides a carefully structured Excel dataset focused on historical U.S. Presidents, which serves as an ideal resource for practicing and mastering data cleaning techniques in Microsoft Excel.
+The file organizes key information, such as president names, political parties, vice presidents, reported annual salaries, and important date stamps, simulating the kind of real-world messy data frequently encountered by analysts.
+The included solved examples guide users through fundamental steps in data wrangling, such as identifying and removing duplicates, correcting inconsistent data entries, standardizing data types, filling in missing values, and effectively managing categorical information.
+Designed for ease of understanding and practical application, the project empowers both beginners and experienced professionals to build confidence in data transformation workflows essential for accurate data analysis and reporting.
